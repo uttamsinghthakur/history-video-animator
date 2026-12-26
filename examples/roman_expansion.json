@@ -1,0 +1,103 @@
+{
+  "title": "Rise of the Roman Republic",
+  "subtitle": "From a Tiber River town to master of the Mediterranean",
+  "preset": "youtube",
+  "theme": "parchment",
+  "voice": "en-US-AndrewNeural",
+  "enable_tts": true,
+  "enable_subtitles": true,
+  "scenes": [
+    {
+      "id": "intro",
+      "type": "chapter",
+      "date_label": "509 BCE – 146 BCE",
+      "title": "Rise of the Roman Republic",
+      "subtitle": "How one Italian city conquered the Mediterranean world",
+      "narration": "In 509 BCE, Rome cast out its kings and forged a republic destined to reshape the ancient Mediterranean.",
+      "duration": 4.2,
+      "data": {
+        "kicker": "Historical Chronicle • Episode I"
+      }
+    },
+    {
+      "id": "punic_map",
+      "type": "map",
+      "date_label": "264 – 146 BCE",
+      "title": "The Punic Campaigns",
+      "narration": "Across three bitter wars, Rome challenged Carthage at sea and crossed into Sicily, Iberia, and North Africa.",
+      "duration": 5.5,
+      "data": {
+        "bounds": [-10.0, 32.0, 29.0, 50.0],
+        "territories": [
+          {
+            "label": "Roman Republic",
+            "color": "#922724",
+            "start": 0.08,
+            "end": 0.38,
+            "polygon": [[7.8, 45.2], [13.5, 45.6], [18.4, 40.1], [16.0, 38.0], [13.0, 41.0], [9.5, 43.8]]
+          },
+          {
+            "label": "Carthage",
+            "color": "#244e72",
+            "start": 0.14,
+            "end": 0.44,
+            "polygon": [[-6.0, 36.2], [0.5, 39.2], [2.5, 37.0], [11.2, 34.8], [10.8, 37.2], [3.2, 36.8], [-5.8, 35.8]]
+          }
+        ],
+        "arrows": [
+          {"from": "Rome", "to": "Carthage", "color": "#922724", "curve": 0.25, "start": 0.32, "end": 0.65},
+          {"from": "Carthage", "to": "Tarraco", "color": "#244e72", "curve": -0.22, "start": 0.36, "end": 0.68},
+          {"from": "Tarraco", "to": "Cannae", "color": "#244e72", "curve": -0.28, "start": 0.50, "end": 0.86}
+        ],
+        "cities": ["Rome", "Carthage", "Tarraco", "Cannae", "Massalia", "Athens"],
+        "legend": [
+          {"label": "Roman Republic", "color": "#922724"},
+          {"label": "Carthaginian Empire", "color": "#244e72"}
+        ]
+      }
+    },
+    {
+      "id": "timeline",
+      "type": "timeline",
+      "date_label": "Key Milestones",
+      "title": "Three Centuries of Expansion",
+      "narration": "From the founding of the Republic to the fall of Carthage, Rome steadily expanded its reach across southern Europe.",
+      "duration": 5.2,
+      "data": {
+        "counter": {
+          "from": 10000,
+          "to": 1950000,
+          "suffix": " km²",
+          "label": "Peak Republic Territory"
+        },
+        "events": [
+          {"year": "509 BCE", "label": "Republic Founded"},
+          {"year": "264 BCE", "label": "First Punic War"},
+          {"year": "216 BCE", "label": "Battle of Cannae"},
+          {"year": "202 BCE", "label": "Victory at Zama"},
+          {"year": "146 BCE", "label": "Carthage Falls"}
+        ]
+      }
+    },
+    {
+      "id": "architecture_slide",
+      "type": "slide",
+      "date_label": "Civic Legacy",
+      "title": "Roads, Aqueducts & Law",
+      "narration": "Conquest was sealed not just by legions, but by stone roads, aqueducts, and enduring civic institutions.",
+      "duration": 4.8,
+      "data": {
+        "art": "colosseum",
+        "zoom_start": 1.0,
+        "zoom_end": 1.15,
+        "pan_x_start": -0.05,
+        "pan_x_end": 0.05,
+        "bullets": [
+          "Over 80,000 km of paved roads",
+          "Concrete aqueducts feeding cities",
+          "Codified Senate & magistrate law"
+        ]
+      }
+    }
+  ]
+}

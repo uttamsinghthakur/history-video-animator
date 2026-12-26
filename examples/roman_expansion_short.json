@@ -1,0 +1,68 @@
+{
+  "title": "Hannibal Crosses the Alps",
+  "subtitle": "218 BCE • The daring march that shook Rome",
+  "preset": "shorts",
+  "theme": "imperial",
+  "voice": "en-US-AndrewNeural",
+  "enable_tts": true,
+  "enable_subtitles": true,
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "chapter",
+      "date_label": "218 BCE",
+      "title": "Hannibal Crosses the Alps",
+      "subtitle": "How Carthage stunned Rome from the north",
+      "narration": "In 218 BCE, Hannibal risked everything to march his army over the Alps and strike Italy directly.",
+      "duration": 3.6,
+      "data": {
+        "kicker": "60-Second History"
+      }
+    },
+    {
+      "id": "route_map",
+      "type": "map",
+      "date_label": "218 – 216 BCE",
+      "title": "The Northern Route",
+      "narration": "Departing Iberia, Carthaginian columns bypassed Rome's navy and descended into northern Italy.",
+      "duration": 4.2,
+      "data": {
+        "bounds": [-3.0, 22.0, 32.0, 49.0],
+        "territories": [
+          {
+            "color": "#c43a34",
+            "start": 0.08,
+            "end": 0.38,
+            "polygon": [[7.8, 45.2], [13.5, 45.6], [18.4, 40.1], [16.0, 38.0], [13.0, 41.0], [9.5, 43.8]]
+          }
+        ],
+        "arrows": [
+          {"from": "Tarraco", "to": "Massalia", "color": "#daaf55", "curve": -0.18, "start": 0.2, "end": 0.55},
+          {"from": "Massalia", "to": "Cannae", "color": "#daaf55", "curve": -0.35, "start": 0.45, "end": 0.88}
+        ],
+        "cities": ["Tarraco", "Massalia", "Rome", "Cannae", "Carthage"],
+        "legend": [
+          {"label": "Hannibal's March", "color": "#daaf55"},
+          {"label": "Roman Republic", "color": "#c43a34"}
+        ]
+      }
+    },
+    {
+      "id": "fleet_slide",
+      "type": "slide",
+      "date_label": "Command of the Sea",
+      "title": "Why Go Overland?",
+      "narration": "Roman fleets dominated the western Mediterranean, forcing Hannibal onto one of history's boldest marches.",
+      "duration": 3.8,
+      "data": {
+        "art": "fleet",
+        "zoom_start": 1.02,
+        "zoom_end": 1.16,
+        "bullets": [
+          "Rome controlled Sicily & Corsica",
+          "Surprise outweighed winter losses"
+        ]
+      }
+    }
+  ]
+}
