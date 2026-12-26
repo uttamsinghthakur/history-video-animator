@@ -236,7 +236,7 @@ def render_map_frame(
         lw = 230
         lh = len(legend) * row_h + 18
         lx0 = 30
-        ly0 = height - lh - int(height * (0.20 if portrait else 0.14))
+        ly0 = (by0 + bh + 14) if (portrait and scene.title) else (height - lh - int(height * 0.14))
         draw.rounded_rectangle([lx0, ly0, lx0 + lw, ly0 + lh], radius=8, fill=(*theme.surface, 226), outline=(*theme.gold, 175), width=1)
         for i, item in enumerate(legend):
             col = _hex_to_rgb(item.get("color"), theme.accent)
